@@ -27,6 +27,22 @@ Thirty-three public repos extracted from live production code. No frameworks. No
 
 <br>
 
+<div align="center">
+
+## The Reel
+
+</div>
+
+[![Bryan Hamilton - studio reel](https://homepagereel.com/p/bryanhamilton-studio-files-dbb2959e/Bryan-Hamilton-poster.jpg)](https://bryanhamilton.info/reel/)
+
+<div align="center">
+
+**A video about me and the work I ship.** [Watch it on bryanhamilton.info](https://bryanhamilton.info/reel/) - it plays right on the page.
+
+</div>
+
+<br>
+
 I've been building for the web since the late '90s: KPMG back-office systems, the NY Daily News CMS through four full redesigns, Jackson Hewitt's CMS migration, Cellebrite's marketing platform, and OUTFRONT Media apps reaching millions of commuters daily. Today I run [The DJ Calendar](https://bryanhamilton.info/projects), an electronic music discovery platform I founded in 2015: ~1,000 schema.org-rich pages, a custom PHP/MySQL stack, and zero-dependency tooling I build when off-the-shelf answers aren't good enough.
 
 **Every repo here is extracted from production code.** Not a tutorial. Not a boilerplate. The actual thing, cleaned and documented.
