@@ -21,7 +21,7 @@
 <br>
 
 **25+ years building for the web in PHP and vanilla JavaScript. <br>
-Thirty-three public repos extracted from live production code. No frameworks. No tutorials.**
+Thirty-four public repos extracted from live production code. No frameworks. No tutorials.**
 
 </div>
 
