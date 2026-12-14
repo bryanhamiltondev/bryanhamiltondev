@@ -370,7 +370,7 @@ Hardened vanilla-JS fetch wrapper. CSRF token lifecycle, header+body dual inject
 
 ## Latest writing
 
-<!-- WRITING-LIST:START -->- [Stop Optimizing Pages. Start Optimizing Facts.](https://dev.to/bryanhamiltondev/stop-optimizing-pages-start-optimizing-facts-4j84)- [The File on My Server Was Not the File in My Repo](https://dev.to/bryanhamiltondev/the-file-on-my-server-was-not-the-file-in-my-repo-n8e)- [Twenty-five years in, I became a CodeNewbie again.](https://dev.to/bryanhamiltondev/twenty-five-years-in-i-became-a-codenewbie-again-47am)<!-- WRITING-LIST:END -->
+<!-- WRITING-LIST:START -->- [My Website Cleans Up After Itself on Christmas Day](https://dev.to/bryanhamiltondev/my-website-cleans-up-after-itself-on-christmas-day-3908)- [Stop Optimizing Pages. Start Optimizing Facts.](https://dev.to/bryanhamiltondev/stop-optimizing-pages-start-optimizing-facts-4j84)- [The File on My Server Was Not the File in My Repo](https://dev.to/bryanhamiltondev/the-file-on-my-server-was-not-the-file-in-my-repo-n8e)<!-- WRITING-LIST:END -->
 
 </div>
 
