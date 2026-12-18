@@ -12,7 +12,7 @@
 <a href="https://www.linkedin.com/in/bryanhamiltondev"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://www.wikidata.org/wiki/Q142141680"><img src="https://img.shields.io/badge/Wikidata-Q142141680-00d2ff?style=flat-square&logo=wikidata&logoColor=white" alt="Wikidata entity Q142141680"></a>
 <a href="https://www.facebook.com/groups/front.designer"><img src="https://img.shields.io/badge/Front--End_Developer_Group-211.9K_members-1877f2?style=flat-square&logo=facebook&logoColor=white" alt="Front-End Developer Facebook group"></a>
-<a href="https://bryanhamilton.info/projects"><img src="https://img.shields.io/badge/The_DJ_Calendar-ff6b35?style=flat-square&logo=googlechrome&logoColor=white" alt="The DJ Calendar"></a>
+<a href="https://thedjcalendar.com/"><img src="https://img.shields.io/badge/The_DJ_Calendar-ff6b35?style=flat-square&logo=googlechrome&logoColor=white" alt="The DJ Calendar"></a>
 
 <br>
 
@@ -22,6 +22,10 @@
 
 **25+ years building for the web in PHP and vanilla JavaScript. <br>
 Thirty-four public repos extracted from live production code. No frameworks. No tutorials.**
+
+<br>
+
+**Full-stack web engineer. Founder of The DJ Calendar. Avid music fan - I don't DJ; I built the calendar for the people who do.**
 
 </div>
 
@@ -43,13 +47,13 @@ Thirty-four public repos extracted from live production code. No frameworks. No 
 
 <br>
 
-I've been building for the web since the late '90s: KPMG back-office systems, the NY Daily News CMS through four full redesigns, Jackson Hewitt's CMS migration, Cellebrite's marketing platform, and OUTFRONT Media apps reaching millions of commuters daily. Today I run [The DJ Calendar](https://bryanhamilton.info/projects), an electronic music discovery platform I founded in 2015: ~1,000 schema.org-rich pages, a custom PHP/MySQL stack, and zero-dependency tooling I build when off-the-shelf answers aren't good enough.
+I've been building for the web since the late '90s: KPMG back-office systems, the NY Daily News CMS through four full redesigns, Jackson Hewitt's CMS migration, Cellebrite's marketing platform, and OUTFRONT Media apps reaching millions of commuters daily. Today I run [The DJ Calendar](https://thedjcalendar.com/), an electronic music discovery platform I founded in 2015: ~1,000 schema.org-rich pages, a custom PHP/MySQL stack, and zero-dependency tooling I build when off-the-shelf answers aren't good enough.
 
 **Every repo here is extracted from production code.** Not a tutorial. Not a boilerplate. The actual thing, cleaned and documented.
 
 **Open to work, available immediately:** full-stack web engineering roles, PHP/JavaScript-focused. Remote, hybrid or on-site anywhere in the NYC metro area, including Manhattan. Also open to senior individual contributor or lead developer positions where I can ship production code and mentor junior engineers.
 
-> **Currently building:** The DJ Calendar Newsletter system - double opt-in subscriber management, PDO-driven, for artist alerts and venue announcements.
+> **Just shipped (Dec 2026):** double opt-in Radar newsletter and ticket affiliate links for The DJ Calendar; entity-strengthening pass live on bryanhamilton.info.
 
 <br>
 
@@ -76,7 +80,7 @@ Plain vanilla JavaScript, no frameworks. Live, working demos of six of the repos
 
 ## The DJ Calendar Ecosystem
 
-*Everything that powers [thedjcalendar.com](https://bryanhamilton.info/projects) - extracted as patterns.*
+*Everything that powers [thedjcalendar.com](https://thedjcalendar.com/) - extracted as patterns.*
 
 </div>
 
@@ -387,8 +391,8 @@ Hardened vanilla-JS fetch wrapper. CSRF token lifecycle, header+body dual inject
 <a href="https://github-readme-stats.vercel.app/api?username=bryanhamiltondev&show_icons=true&theme=dark&bg_color=0d1117&text_color=e6edf3&icon_color=00d2ff&title_color=00d2ff&border_color=30363d&hide_rank=true&hide=contribs">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=bryanhamiltondev&show_icons=true&theme=dark&bg_color=0d1117&text_color=e6edf3&icon_color=00d2ff&title_color=00d2ff&border_color=30363d&hide_rank=true&hide=contribs" alt="GitHub Stats">
 </a>
-<a href="https://github-readme-stats.vercel.app/api/top-langs/?username=bryanhamiltondev&layout=compact&theme=dark&bg_color=0d1117&text_color=e6edf3&title_color=00d2ff&border_color=30363d&langs_count=6">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bryanhamiltondev&layout=compact&theme=dark&bg_color=0d1117&text_color=e6edf3&title_color=00d2ff&border_color=30363d&langs_count=6" alt="Top Languages">
+<a href="https://github-readme-stats.vercel.app/api/top-langs/?username=bryanhamiltondev&layout=compact&theme=dark&bg_color=0d1117&text_color=e6edf3&title_color=00d2ff&border_color=30363d&hide_rank=true&hide=contribs&langs_count=6">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bryanhamiltondev&layout=compact&theme=dark&bg_color=0d1117&text_color=e6edf3&title_color=00d2ff&border_color=30363d&hide_rank=true&hide=contribs&langs_count=6" alt="Top Languages">
 </a>
 
 <br><br>
