@@ -391,8 +391,8 @@ Hardened vanilla-JS fetch wrapper. CSRF token lifecycle, header+body dual inject
 <a href="https://github-readme-stats.vercel.app/api?username=bryanhamiltondev&show_icons=true&theme=dark&bg_color=0d1117&text_color=e6edf3&icon_color=00d2ff&title_color=00d2ff&border_color=30363d&hide_rank=true&hide=contribs">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=bryanhamiltondev&show_icons=true&theme=dark&bg_color=0d1117&text_color=e6edf3&icon_color=00d2ff&title_color=00d2ff&border_color=30363d&hide_rank=true&hide=contribs" alt="GitHub Stats">
 </a>
-<a href="https://github-readme-stats.vercel.app/api/top-langs/?username=bryanhamiltondev&layout=compact&theme=dark&bg_color=0d1117&text_color=e6edf3&title_color=00d2ff&border_color=30363d&hide_rank=true&hide=contribs&langs_count=6">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bryanhamiltondev&layout=compact&theme=dark&bg_color=0d1117&text_color=e6edf3&title_color=00d2ff&border_color=30363d&hide_rank=true&hide=contribs&langs_count=6" alt="Top Languages">
+<a href="https://github-readme-stats.vercel.app/api/top-langs/?username=bryanhamiltondev&layout=compact&theme=dark&bg_color=0d1117&text_color=e6edf3&title_color=00d2ff&border_color=30363d&langs_count=6">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bryanhamiltondev&layout=compact&theme=dark&bg_color=0d1117&text_color=e6edf3&title_color=00d2ff&border_color=30363d&langs_count=6" alt="Top Languages">
 </a>
 
 <br><br>
