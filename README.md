@@ -21,7 +21,7 @@
 <br>
 
 **25+ years building for the web in PHP and vanilla JavaScript. <br>
-Thirty-five public repos extracted from live production code. No frameworks. No tutorials.**
+Thirty-six public repos extracted from live production code. No frameworks. No tutorials.**
 
 <br>
 
@@ -53,7 +53,7 @@ I've been building for the web since the late '90s: KPMG back-office systems, th
 
 **Open to work, available immediately:** full-stack web engineering roles, PHP/JavaScript-focused. Remote, hybrid or on-site anywhere in the NYC metro area, including Manhattan. Also open to senior individual contributor or lead developer positions where I can ship production code and mentor junior engineers.
 
-> **Just shipped (Dec 2026):** the [Carousel of Progress](https://bryanhamilton.info/carousel-of-progress/) - a rotating-theater ride through four acts of this year's shipping; per-city and per-venue iCal feeds, Artist of the Week in the Radar newsletter, and a /near-me/ v2 upgrade on The DJ Calendar; 61 redesigned share cards on bryanhamilton.info.
+> **Just shipped (Dec 2026):** [Mission Control](https://bryanhamilton.info/ops/) - a live, self-hosted status deck for my own sites: 17 uptime checks, automated error scans, page views from my own beacon and an IP-geo hit map parsed from raw access logs; the [Carousel of Progress](https://bryanhamilton.info/carousel-of-progress/) - a rotating-theater ride through four acts of this year's shipping; per-city and per-venue iCal feeds, Artist of the Week in the Radar newsletter, and a /near-me/ v2 upgrade on The DJ Calendar; 61 redesigned share cards on bryanhamilton.info.
 
 <br>
 
@@ -72,9 +72,17 @@ Plain vanilla JavaScript, no frameworks. Live, working demos of six of the repos
 
 <br>
 
+### [mission-control](https://github.com/bryanhamiltondev/mission-control)
+
+**A live status deck for your own websites.** Server-side uptime checks with latency bars, automated error scans of served bytes, page views from an own-beacon metrics page, and an IP-geo hit map parsed from raw access logs - country + coords cached only, or the panel says it's offline instead of faking it. CRT boot-flicker, radar sweep, no JS required, zero dependencies.
+
+[`mission-control` ->](https://github.com/bryanhamiltondev/mission-control)
+
+<br>
+
 ### [carousel-of-progress](https://github.com/bryanhamiltondev/carousel-of-progress)
 
-**The site's year told as a rotating theater ride.** A pure-CSS 3D stage ring revolves through four acts of the 2026 build - chase-light marquee, velvet curtains, footlights, swipe support - one HTML file, vanilla JS, zero dependencies. Hosted by Littlebird, my AI co-worker.
+**The site's year told as a rotating theater ride.** A pure-CSS 3D stage ring revolves through four acts of the 2026 build - chase-light marquee, velvet curtains, footlights, swipe support - one HTML file, vanilla JS, zero dependencies. Hosted by Code Jesus.
 
 [`carousel-of-progress` ->](https://github.com/bryanhamiltondev/carousel-of-progress)
 
