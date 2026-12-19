@@ -10,7 +10,7 @@
 <a href="https://bryanhamilton.info/bryan-hamilton-tech.html"><img src="https://img.shields.io/badge/Resume-Full--Stack_Web_Engineer-24292f?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume"></a>
 <a href="https://calendly.com/hello-bryanhamilton/meet-and-greet"><img src="https://img.shields.io/badge/Book_a_15--min_call-3ddc84?style=flat-square&logo=googlecalendar&logoColor=white" alt="Book a 15-minute call"></a>
 <a href="https://www.linkedin.com/in/bryanhamiltondev"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://www.wikidata.org/wiki/Q142141680"><img src="https://img.shields.io/badge/Wikidata-Q142141680-00d2ff?style=flat-square&logo=wikidata&logoColor=white" alt="Wikidata entity Q142141680"></a>
+<a href="https://www.wikidata.org/wiki/Q141665224"><img src="https://img.shields.io/badge/Wikidata-Q141665224-00d2ff?style=flat-square&logo=wikidata&logoColor=white" alt="Wikidata entity Q141665224"></a>
 <a href="https://www.facebook.com/groups/front.designer"><img src="https://img.shields.io/badge/Front--End_Developer_Group-211.9K_members-1877f2?style=flat-square&logo=facebook&logoColor=white" alt="Front-End Developer Facebook group"></a>
 <a href="https://thedjcalendar.com/"><img src="https://img.shields.io/badge/The_DJ_Calendar-ff6b35?style=flat-square&logo=googlechrome&logoColor=white" alt="The DJ Calendar"></a>
 
@@ -21,7 +21,7 @@
 <br>
 
 **25+ years building for the web in PHP and vanilla JavaScript. <br>
-Thirty-four public repos extracted from live production code. No frameworks. No tutorials.**
+Thirty-five public repos extracted from live production code. No frameworks. No tutorials.**
 
 <br>
 
@@ -53,7 +53,7 @@ I've been building for the web since the late '90s: KPMG back-office systems, th
 
 **Open to work, available immediately:** full-stack web engineering roles, PHP/JavaScript-focused. Remote, hybrid or on-site anywhere in the NYC metro area, including Manhattan. Also open to senior individual contributor or lead developer positions where I can ship production code and mentor junior engineers.
 
-> **Just shipped (Dec 2026):** double opt-in Radar newsletter and ticket affiliate links for The DJ Calendar; entity-strengthening pass live on bryanhamilton.info.
+> **Just shipped (Dec 2026):** the [Carousel of Progress](https://bryanhamilton.info/carousel-of-progress/) - a rotating-theater ride through four acts of this year's shipping; per-city and per-venue iCal feeds, Artist of the Week in the Radar newsletter, and a /near-me/ v2 upgrade on The DJ Calendar; 61 redesigned share cards on bryanhamilton.info.
 
 <br>
 
@@ -69,6 +69,14 @@ I've been building for the web since the late '90s: KPMG back-office systems, th
 Plain vanilla JavaScript, no frameworks. Live, working demos of six of the repos below, an animated career timeline, a page search built on `instant-search-index`, and PageSpeed Insights scores of **99 / 100 / 100 / 100**. Open your browser console when you visit. 👀
 
 [`bryanhamilton.info` ->](https://bryanhamilton.info)
+
+<br>
+
+### [carousel-of-progress](https://github.com/bryanhamiltondev/carousel-of-progress)
+
+**The site's year told as a rotating theater ride.** A pure-CSS 3D stage ring revolves through four acts of the 2026 build - chase-light marquee, velvet curtains, footlights, swipe support - one HTML file, vanilla JS, zero dependencies. Hosted by Littlebird, my AI co-worker.
+
+[`carousel-of-progress` ->](https://github.com/bryanhamiltondev/carousel-of-progress)
 
 <br>
 
